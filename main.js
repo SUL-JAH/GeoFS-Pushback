@@ -70,53 +70,79 @@ function main() {
     let _0x2e6f7e;
 
     function _0x37eb5f() {
-        const _0x301c68 = _0x76c3fa;
-        _0x2e6f7e != void 0x0 && _0x2e6f7e[_0x301c68(0x152)]();
-        _0x2e6f7e = window[_0x301c68(0x160)]('', _0x301c68(0x176), 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=no,width=780,height=300,top=' + (screen[_0x301c68(0x166)] - 0x190) + _0x301c68(0x133) + (screen[_0x301c68(0x142)] - 0x348)), _0x2e6f7e[_0x301c68(0x159)][_0x301c68(0x146)][_0x301c68(0x131)] = _0x301c68(0x129);
-        let _0x2be97a = _0x2e6f7e[_0x301c68(0x159)][_0x301c68(0x16a)](_0x301c68(0x15d)),
-            _0x2c809c = _0x2e6f7e['document'][_0x301c68(0x16a)](_0x301c68(0x172)),
-            _0xc38209 = _0x2e6f7e[_0x301c68(0x159)][_0x301c68(0x16a)](_0x301c68(0x154)),
-            _0x46d315 = _0x2e6f7e[_0x301c68(0x159)][_0x301c68(0x16a)]('reset'),
-            _0x2be90c = _0x2e6f7e[_0x301c68(0x159)][_0x301c68(0x16a)](_0x301c68(0x126)),
-            _0x3eab34 = _0x2e6f7e[_0x301c68(0x159)]['getElementById'](_0x301c68(0x169));
-        _0x2c809c[_0x301c68(0x14d)] = function() {
-            const _0x4f3dc8 = _0x301c68;
-            pushback[_0x4f3dc8(0x14c)] == !![] && (pushback[_0x4f3dc8(0x170)]((parseInt(this[_0x4f3dc8(0x156)]) - 0x28) / 0x2), _0x2be90c[_0x4f3dc8(0x131)] = (parseInt(this['value']) - 0x28) / 0x2);
-        }, _0x2be97a[_0x301c68(0x14d)] = function() {
-            const _0x2e62f9 = _0x301c68;
-            pushback[_0x2e62f9(0x14c)] == !![] && (pushback[_0x2e62f9(0x16f)]((parseInt(this['value']) - 0x32) / 0x32), _0x3eab34[_0x2e62f9(0x131)] = (parseInt(this[_0x2e62f9(0x156)]) - 0x32) / 0x32);
-        }, _0xc38209[_0x301c68(0x14d)] = async function() {
-            const _0x523704 = _0x301c68;
-            pushback['pushBackState'] === ![] ? pushback[_0x523704(0x130)](geofs[_0x523704(0x163)][_0x523704(0x167)]['id']) === !![] && (geofs[_0x523704(0x163)][_0x523704(0x167)][_0x523704(0x161)] == !![] && geofs[_0x523704(0x12a)][_0x523704(0x168)]['rollingSpeed'] < 0.5 && (await pushback['setUpdate'](), pushback[_0x523704(0x13d)](), pushback[_0x523704(0x14c)] = !![], geofs[_0x523704(0x12a)][_0x523704(0x168)]['pushBackTruck'] = 0x1, defaultFriction = geofs[_0x523704(0x163)][_0x523704(0x167)]['setup'][_0x523704(0x136)][_0x523704(0x171)]['lockSpeed'], geofs[_0x523704(0x163)][_0x523704(0x167)]['setup'][_0x523704(0x136)][_0x523704(0x171)][_0x523704(0x178)] = 0.5)) : (pushback[_0x523704(0x14c)] = ![], geofs[_0x523704(0x12a)]['values'][_0x523704(0x15c)] = 0x0, geofs['aircraft'][_0x523704(0x167)][_0x523704(0x12f)]['pushbackTruck'][_0x523704(0x158)][_0x523704(0x139)](), pushback[_0x523704(0x175)](), pushback[_0x523704(0x145)](), _0x46d315[_0x523704(0x125)]());
-        }, _0x46d315['onclick'] = function() {
-            const _0x147915 = _0x301c68;
-            _0x2be97a[_0x147915(0x156)] = '50', _0x3eab34[_0x147915(0x131)] = '0', _0x2c809c[_0x147915(0x156)] = '40', _0x2be90c[_0x147915(0x131)] = '0', pushback[_0x147915(0x145)](), pushback[_0x147915(0x170)](0x0), pushback[_0x147915(0x145)](), pushback['startYaw'](0x0);
-        }, _0x2e6f7e[_0x301c68(0x173)] = function() {
-            const _0x41c55e = _0x301c68;
-            pushback[_0x41c55e(0x14c)] = ![], geofs['animation'][_0x41c55e(0x168)]['pushBackTruck'] = 0x0, geofs[_0x41c55e(0x163)][_0x41c55e(0x167)][_0x41c55e(0x12f)]['pushbackTruck']['object3d'][_0x41c55e(0x139)](), pushback[_0x41c55e(0x175)](), pushback[_0x41c55e(0x145)](), _0x46d315[_0x41c55e(0x125)]();
-        }, _0x2e6f7e[_0x301c68(0x149)]('keydown', function(_0x25810f) {
-            const _0x5d2ed6 = _0x301c68;
-            if (_0x25810f[_0x5d2ed6(0x12e)] === 0x26 && pushback['speed'] < 0x14) {
-                let _0x2f7624 = pushback[_0x5d2ed6(0x172)] + 0.5;
-                pushback['startBack'](_0x2f7624), _0x2be90c['innerHTML'] = _0x2f7624, _0x2c809c[_0x5d2ed6(0x156)] = _0x2f7624 * 0x2 + 0x28;
-            } else {
-                if (_0x25810f[_0x5d2ed6(0x12e)] === 0x28 && pushback[_0x5d2ed6(0x172)] > -0x14) {
-                    let _0x568d06 = pushback[_0x5d2ed6(0x172)] - 0.5;
-                    pushback[_0x5d2ed6(0x170)](_0x568d06), _0x2be90c[_0x5d2ed6(0x131)] = _0x568d06, _0x2c809c[_0x5d2ed6(0x156)] = _0x568d06 * 0x2 + 0x28;
-                } else {
-                    if (_0x25810f['keyCode'] === 0x27 && pushback[_0x5d2ed6(0x15d)] < 0x1) {
-                        let _0x553f43 = Math[_0x5d2ed6(0x17a)]((pushback[_0x5d2ed6(0x15d)] + 0.02) * 0x64) / 0x64;
-                        pushback[_0x5d2ed6(0x16f)](_0x553f43), _0x3eab34[_0x5d2ed6(0x131)] = _0x553f43, _0x2be97a[_0x5d2ed6(0x156)] = _0x553f43 * 0x32 + 0x32;
-                    } else {
-                        if (_0x25810f[_0x5d2ed6(0x12e)] === 0x25 && pushback[_0x5d2ed6(0x15d)] > -0x1) {
-                            let _0x43d785 = Math[_0x5d2ed6(0x17a)]((pushback[_0x5d2ed6(0x15d)] - 0.02) * 0x64) / 0x64;
-                            pushback[_0x5d2ed6(0x16f)](_0x43d785), _0x3eab34[_0x5d2ed6(0x131)] = _0x43d785, _0x2be97a[_0x5d2ed6(0x156)] = _0x43d785 * 0x32 + 0x32;
-                        }
-                    }
-                }
+        var existing = document.getElementById('geofs-pb-hud');
+        if (existing) {
+            existing.style.display = existing.style.display === 'none' ? 'block' : 'none';
+            return;
+        }
+        var hud = document.createElement('div');
+        hud.id = 'geofs-pb-hud';
+        hud.style.cssText = 'position:fixed;top:60px;left:15px;z-index:99999;background:rgba(15,20,30,0.88);color:#fff;padding:12px 15px;border-radius:12px;font-family:sans-serif;font-size:13px;width:210px;border:1px solid rgba(255,255,255,0.2);';
+        hud.innerHTML = '<div style="font-weight:bold;margin-bottom:8px;display:flex;justify-content:space-between;"><span>PUSHBACK HUD</span><span id="pb-close" style="cursor:pointer;color:#ff6b6b;">X</span></div><button id="pb-toggle" style="width:100%;padding:6px;margin-bottom:6px;border:none;border-radius:6px;background:#2ecc71;color:#000;font-weight:bold;cursor:pointer;">Enable Pushback</button><button id="pb-reset" style="width:100%;padding:5px;margin-bottom:10px;border:none;border-radius:6px;background:#555;color:#fff;cursor:pointer;">Stop / Reset</button><div>Speed: <b id="pb-spd-val">0</b></div><input id="pb-spd" type="range" min="0" max="80" value="40" style="width:100%;margin-bottom:8px;"><div>Turn (Yaw): <b id="pb-yaw-val">0</b></div><input id="pb-yaw" type="range" min="0" max="100" value="50" style="width:100%;">';
+        document.body.appendChild(hud);
+
+        var spdSlider = document.getElementById('pb-spd'),
+            yawSlider = document.getElementById('pb-yaw'),
+            spdVal = document.getElementById('pb-spd-val'),
+            yawVal = document.getElementById('pb-yaw-val'),
+            toggleBtn = document.getElementById('pb-toggle'),
+            resetBtn = document.getElementById('pb-reset');
+
+        document.getElementById('pb-close').onclick = function() { hud.style.display = 'none'; };
+
+        spdSlider.oninput = function() {
+            if (pushback.pushBackState) {
+                var s = ((parseInt(this.value) - 40) / 40) * 4;
+                pushback.startBack(s);
+                spdVal.innerText = s;
             }
-        });
+        };
+
+        yawSlider.oninput = function() {
+            if (pushback.pushBackState) {
+                var y = ((parseInt(this.value) - 50) / 50) * 4;
+                pushback.startYaw(y);
+                yawVal.innerText = y;
+            }
+        };
+
+        toggleBtn.onclick = async function() {
+            if (!pushback.pushBackState) {
+                if (pushback.checkAircraft(geofs.aircraft.instance.id) && geofs.aircraft.instance.groundContact && geofs.animation.values.rollingSpeed < 0.5) {
+                    await pushback.setUpdate();
+                    pushback.addPushBackTruck();
+                    pushback.pushBackState = true;
+                    geofs.animation.values.pushBackTruck = 1;
+                    defaultFriction = geofs.aircraft.instance.setup.contactProperties.wheel.lockSpeed;
+                    geofs.aircraft.instance.setup.contactProperties.wheel.lockSpeed = 0.5;
+                    toggleBtn.innerText = 'Disable Pushback';
+                    toggleBtn.style.background = '#e74c3c';
+                    toggleBtn.style.color = '#fff';
+                }
+            } else {
+                pushback.pushBackState = false;
+                geofs.animation.values.pushBackTruck = 0;
+                geofs.aircraft.instance.setup.parts.pushbackTruck.object3d.destroy();
+                pushback.stopPushback();
+                pushback.stopBack();
+                resetBtn.click();
+                toggleBtn.innerText = 'Enable Pushback';
+                toggleBtn.style.background = '#2ecc71';
+                toggleBtn.style.color = '#000';
+            }
+        };
+
+        resetBtn.onclick = function() {
+            spdSlider.value = '40';
+            spdVal.innerText = '0';
+            yawSlider.value = '50';
+            yawVal.innerText = '0';
+            pushback.stopBack();
+            pushback.startBack(0);
+            pushback.startYaw(0);
+        };
     }
+
     pushback[_0x76c3fa(0x14c)] = ![], pushback['checkAircraft'] = function(_0x2ab80f) {
         return pushbackInfo[_0x2ab80f] ? !![] : ![];
     }, pushback[_0x76c3fa(0x128)] = function() {
