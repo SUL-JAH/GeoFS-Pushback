@@ -106,7 +106,7 @@ function main() {
             }
         };
 
-        toggleBtn.onclick = async function() {
+              toggleBtn.onclick = async function() {
             if (!pushback.pushBackState) {
                 if (pushback.checkAircraft(geofs.aircraft.instance.id) && geofs.aircraft.instance.groundContact && geofs.animation.values.rollingSpeed < 0.5) {
                     await pushback.setUpdate();
@@ -122,16 +122,22 @@ function main() {
             } else {
                 pushback.pushBackState = false;
                 geofs.animation.values.pushBackTruck = 0;
-                pushback.stopBack();
-                pushback.stopPushback();
                 clearInterval(pushback.lockInt);
+                clearInterval(pushback[_0x76c3fa(0x12d)]);
+                pushback.speed = 0;
+                pushback.yaw = 0;
+                geofs.animation.values.yawPushback = 0;
+                geofs.aircraft.instance.setup.contactProperties.wheel.lockSpeed = defaultFriction || 15;
+                try { pushback[_0x76c3fa(0x175)](); } catch (e) {}
                 try { geofs.aircraft.instance.parts.pushbackTruck.object3d.destroy(); } catch (e) {}
-                resetBtn.click();
+                spdSlider.value = '40';
+                spdVal.innerText = '0';
+                yawSlider.value = '50';
+                yawVal.innerText = '0';
                 toggleBtn.innerText = 'Enable Pushback';
                 toggleBtn.style.background = '#2ecc71';
                 toggleBtn.style.color = '#000';
             }
-            
         };
 
         resetBtn.onclick = function() {
@@ -139,10 +145,13 @@ function main() {
             spdVal.innerText = '0';
             yawSlider.value = '50';
             yawVal.innerText = '0';
-            pushback.stopBack();
-            pushback.startBack(0);
+            clearInterval(pushback.lockInt);
+            clearInterval(pushback[_0x76c3fa(0x12d)]);
+            pushback.speed = 0;
             pushback.startYaw(0);
+            geofs.aircraft.instance.rigidBody.setLinearVelocity([0, 0, 0]);
         };
+
     }
 
     pushback[_0x76c3fa(0x14c)] = ![], pushback['checkAircraft'] = function(_0x2ab80f) {
