@@ -122,14 +122,16 @@ function main() {
             } else {
                 pushback.pushBackState = false;
                 geofs.animation.values.pushBackTruck = 0;
-                geofs.aircraft.instance.setup.parts.pushbackTruck.object3d.destroy();
-                pushback.stopPushback();
                 pushback.stopBack();
+                pushback.stopPushback();
+                clearInterval(pushback.lockInt);
+                try { geofs.aircraft.instance.parts.pushbackTruck.object3d.destroy(); } catch (e) {}
                 resetBtn.click();
                 toggleBtn.innerText = 'Enable Pushback';
                 toggleBtn.style.background = '#2ecc71';
                 toggleBtn.style.color = '#000';
             }
+            
         };
 
         resetBtn.onclick = function() {
