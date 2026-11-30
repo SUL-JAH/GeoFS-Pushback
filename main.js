@@ -58,8 +58,12 @@ function main() {
         const _0x26af9d = _0x76c3fa;
         clearInterval(pushback[_0x26af9d(0x12d)]), pushback[_0x26af9d(0x172)] = 0x0, pushback['pushBack'](0x0), clearInterval(pushback[_0x26af9d(0x12d)]);
     }, pushback[_0x76c3fa(0x134)] = function(_0x1edcab) {
-        const _0x13edf9 = _0x76c3fa;
+        const _0x13edf9 = _0x76c3fa;        if (pushback.yaw && _0x1edcab !== 0) {
+            geofs.aircraft.instance.htr += pushback.yaw * (_0x1edcab < 0 ? -0.05 : 0.05);
+        }
+
         let _0x27e6dc = Math['round'](geofs['animation']['values'][_0x13edf9(0x137)]),
+            
             _0x5497ae = _0x1edcab * Math[_0x13edf9(0x144)](_0x27e6dc * Math['PI'] / 0xb4),
             _0x1082b7 = _0x1edcab * Math[_0x13edf9(0x151)](_0x27e6dc * Math['PI'] / 0xb4);
         geofs[_0x13edf9(0x163)]['instance'][_0x13edf9(0x16b)]['setLinearVelocity']([_0x5497ae, _0x1082b7, 0x0]);
